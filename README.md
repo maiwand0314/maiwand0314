@@ -4,12 +4,12 @@ Full-stack developer at **Xala Technologies** in Oslo. I build multi-tenant SaaS
 
 ## About me
 
-- 🏛️ Consultant on **Bevillingsportalen**, Nordre Follo municipality's case-management system for licences (.NET, SQL Server, Azure DevOps)
-- 📅 Working on **Digilist**, a booking and rental marketplace, where I took the platform from 3 to 10 languages
-- 🧾 Building **Kjedeklar**, a SaaS for the Norwegian Transparency Act (Next.js, Convex)
-- 🤖 Exploring AI agents with the Claude Agent SDK
-- 🎓 BSc in Information Technology (Programming) from Kristiania University of Applied Sciences
-- 📍 Based in Norway
+- Building with Next.js, React, TypeScript, .NET and Convex
+- Working across frontend, backend, APIs, databases and CI/CD
+- Building multi-tenant SaaS for municipalities and businesses, with integrations to public systems
+- Exploring AI agents and AI-assisted development workflows
+- Interested in clean architecture, automated testing and solid developer tooling
+- Based in Norway
 
 ## Tech stack
 
